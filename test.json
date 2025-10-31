@@ -1,0 +1,15 @@
+{
+    "aud": "074d8b6e-9fd4-4b47-8e89-dea02cff6018",
+    "iss": "https://login.microsoftonline.com/fa10b9e3-442f-4fb2-bb37-1b37d38fcf32/v2.0",
+    "iat": 1761900038,
+    "nbf": 1761900038,
+    "exp": 1761903938,
+    "aio": "AbQAS/8aAAAA0r4b+Dgh0wUWXZnqXQrYrStyLZnJ0JxVxV7S5yvC6ipflx5yX5LWlMHMuHr9lgf3rfCw5E1jFncfPVajWQ2UdQkdNAj1Xlwxjpgj4JPxOTwUWVU6X3GOJlWWAxK7DVcyEGB6pmlU0vFk0AgTfPREFRRWRlyTa2U3KWu/kjWuGWo3pQr2bKanOZcUCkLzvsQzqzc1qAlr0l1Mu2RAdCB6hpZ34mK2SuIKSxajGLwJJ70=",
+    "idp": "https://sts.windows.net/9188040d-6c67-4c5b-b112-36a304b66dad/",
+    "nonce": "64B03D09-FA40-4DB4-AAFA0F0B1CF4AE7D",
+    "rh": "1.AQwA47kQ-i9Esk-7Nxs304_PMm6LTQfUn0dLjoneoCz_YBi5AQwMAA.",
+    "sub": "OgaZ8hR8we17KtsmvbKLp3tIjmEyh6qI4LOwZeDyr8U",
+    "tid": "fa10b9e3-442f-4fb2-bb37-1b37d38fcf32",
+    "uti": "StNsPEL_A0C_eebwUZUkAA",
+    "ver": "2.0"
+}
